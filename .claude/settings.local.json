@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/axsal/dev/**)",
+      "Read(//c/Users/axsal/dev/quando//**)",
+      "Bash(cp /c/Users/axsal/Downloads/CLAUDE.md /c/Users/axsal/dev/quale/.claude/CLAUDE.md)",
+      "Bash(cp -r /c/Users/axsal/dev/quando/.claude/rules /c/Users/axsal/dev/quale/.claude/rules)",
+      "Bash(cp /c/Users/axsal/Downloads/signals_spec.md /c/Users/axsal/dev/quale/signals_spec.md)",
+      "Bash(mkdir -p /c/Users/axsal/dev/quale/src/signals/signals /c/Users/axsal/dev/quale/src/signals/data /c/Users/axsal/dev/quale/tests/signals)",
+      "Bash(uv sync *)",
+      "Bash(uv run *)",
+      "Bash(git -C /c/Users/axsal/dev/quale status)",
+      "Bash(git -C /c/Users/axsal/dev/quale remote -v)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
